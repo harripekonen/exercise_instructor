@@ -1,0 +1,650 @@
+[
+  {
+    "id": "stall_passive_hang",
+    "name": "Stall Bars Spinal Decompression Hang",
+    "equipment": "STALL_BARS",
+    "category": "DECOMPRESSION",
+    "targetRegions": ["LOWER_BACK", "UPPER_BACK_LATS", "SHOULDERS_THORACIC"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Face away from the Stall Bars (Puolapuut), grip a high rung overhead, and let your heels lightly touch a lower rung or floor.",
+    "cues": [
+      "Exhale slowly to let your ribs drop and lower back decompress.",
+      "Keep partial weight on your feet if your grip is tired from heavy pulls.",
+      "Relax your neck and take 6–8 slow nasal breaths."
+    ],
+    "youtubeSearchQuery": "stall bars spinal decompression hang stretch short"
+  },
+  {
+    "id": "stall_overhead_lat_stretch",
+    "name": "Stall Bars Overhead Lat & Thoracic Stretch",
+    "equipment": "STALL_BARS",
+    "category": "MOBILITY",
+    "targetRegions": ["UPPER_BACK_LATS", "SHOULDERS_THORACIC"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Face the Stall Bars (Puolapuut), grip a rung at chest-to-shoulder height, step back, and hinge hips back into a flat-back overhead reach.",
+    "cues": [
+      "Drive your hips back while pressing your chest gently toward the floor.",
+      "Keep ribs gently tucked so the stretch hits your lats and thoracic spine, not your lower back.",
+      "Gently shift weight slightly left and right to open both snatch overhead lines."
+    ],
+    "youtubeSearchQuery": "stall bars overhead lat thoracic stretch olympic weightlifting"
+  },
+  {
+    "id": "stall_single_arm_lat_hang",
+    "name": "Stall Bars Side-Body & Lat Decompression",
+    "equipment": "STALL_BARS",
+    "category": "DECOMPRESSION",
+    "targetRegions": ["UPPER_BACK_LATS", "LOWER_BACK", "SHOULDERS_THORACIC"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Stand sideways to the Stall Bars (Puolapuut), hold an upper rung with your outside hand and a hip-height rung with your inside hand.",
+    "cues": [
+      "Push your hips away from the wall to open the entire side line and QL.",
+      "Breathe deeply into the stretched rib cage on every inhale.",
+      "Move smoothly without forcing end-range pinching in the shoulder."
+    ],
+    "youtubeSearchQuery": "stall bars side stretch lat ql decompression"
+  },
+  {
+    "id": "stall_elevated_hip_flexor",
+    "name": "Stall Bars Elevated Hip Flexor & Split-Jerk Opener",
+    "equipment": "STALL_BARS",
+    "category": "MOBILITY",
+    "targetRegions": ["QUADS_HIPS", "LOWER_BACK"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Place one foot up on a knee-height rung of the Stall Bars (Puolapuut) and keep the back leg long with glute lightly squeezed.",
+    "cues": [
+      "Tuck your pelvis slightly under before leaning forward into the front knee.",
+      "Reach the back-leg-side arm overhead to deepen the psoas & jerk split line.",
+      "Pulse gently in and out rather than hanging on your lower back."
+    ],
+    "youtubeSearchQuery": "stall bars standing hip flexor stretch mobility"
+  },
+  {
+    "id": "stall_hamstring_bar_stretch",
+    "name": "Stall Bars Posterior Chain & Hamstring Glide",
+    "equipment": "STALL_BARS",
+    "category": "MOBILITY",
+    "targetRegions": ["QUADS_HIPS", "LOWER_BACK", "CALVES_FEET"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Rest one heel on a hip-height rung of the Stall Bars (Puolapuut) with a micro-bend in the knee.",
+    "cues": [
+      "Hinge from your hips with a tall chest—avoid rounding your lower back.",
+      "Slowly point and flex your ankle 8–10 times to glide the sciatic nerve and calf.",
+      "Keep the tension at a comfortable 5/10 stretch."
+    ],
+    "youtubeSearchQuery": "stall bars hamstring stretch standing mobility"
+  },
+  {
+    "id": "stall_hanging_knee_tucks",
+    "name": "Stall Bars Controlled Hanging Knee Tucks",
+    "equipment": "STALL_BARS",
+    "category": "ACTIVATION",
+    "targetRegions": ["LOWER_BACK", "QUADS_HIPS", "UPPER_BACK_LATS"],
+    "suitablePhases": ["ACTIVE_BALANCE"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Back against the Stall Bars (Puolapuut), grip top rung cleanly so your torso cannot swing.",
+    "cues": [
+      "Exhale and curl your pelvis up slowly without momentum—6 to 8 controlled reps.",
+      "Pause 1 second at the top, then lower slowly to decompress the spine.",
+      "Stop well shy of fatigue; keep this crisp and posture-focused."
+    ],
+    "youtubeSearchQuery": "stall bars hanging knee raises strict core"
+  },
+  {
+    "id": "pullup_dead_hang",
+    "name": "Pull-Up Bar Passive Dead Hang",
+    "equipment": "PULL_UP_BAR",
+    "category": "DECOMPRESSION",
+    "targetRegions": ["SHOULDERS_THORACIC", "UPPER_BACK_LATS", "LOWER_BACK", "WRISTS_FOREARMS"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Take a shoulder-width overhand grip on your pull-up bar. Break into 2–3 comfortable 20–30 second hangs.",
+    "cues": [
+      "Let your shoulders rise gently toward your ears to open the subacromial space.",
+      "Keep toes lightly grounded on a step if grip feels smoked from lifting.",
+      "Take slow, full exhales to drop tension out of your spine."
+    ],
+    "youtubeSearchQuery": "dead hang shoulder mobility spinal decompression short"
+  },
+  {
+    "id": "pullup_scapular_pulls",
+    "name": "Scapular Pull-Ups (Active Hang)",
+    "equipment": "PULL_UP_BAR",
+    "category": "ACTIVATION",
+    "targetRegions": ["UPPER_BACK_LATS", "SHOULDERS_THORACIC"],
+    "suitablePhases": ["PRE_LIFTING", "ACTIVE_BALANCE"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Hang with straight arms on your pull-up bar, wider than shoulders if comfortable.",
+    "cues": [
+      "Keep elbows completely straight and pull shoulder blades down and back.",
+      "Hold the active top position for 2 seconds, then lower with control.",
+      "Perform 2 easy sets of 6–8 reps with 20s shake-out between."
+    ],
+    "youtubeSearchQuery": "scapular pull ups shoulder health demo short"
+  },
+  {
+    "id": "pullup_banded_lat_distraction",
+    "name": "Overhead Banded Lat & Front-Rack Distraction",
+    "equipment": "PULL_UP_BAR",
+    "category": "MOBILITY",
+    "targetRegions": ["UPPER_BACK_LATS", "SHOULDERS_THORACIC", "WRISTS_FOREARMS"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Loop a medium resistance band around the pull-up bar, slip one wrist through, and step back into a hinged stretch.",
+    "cues": [
+      "Let the band gently pull your arm forward while turning your palm up (front-rack bias).",
+      "Sink hips back and breathe into the lat and triceps.",
+      "Gently rotate your rib cage under the stretched arm to find tight corners."
+    ],
+    "youtubeSearchQuery": "banded lat stretch pull up bar front rack mobility"
+  },
+  {
+    "id": "pullup_archer_hang_shift",
+    "name": "Gentle Side-to-Side Hanging Rib Shift",
+    "equipment": "PULL_UP_BAR",
+    "category": "DECOMPRESSION",
+    "targetRegions": ["UPPER_BACK_LATS", "LOWER_BACK"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Hold the pull-up bar with feet lightly supporting some bodyweight on the floor or a box.",
+    "cues": [
+      "Gently drift your hips left and right to bias one lat and lower-back side at a time.",
+      "Keep shoulders relaxed and breathing smooth—zero forcing.",
+      "Rest 15 seconds halfway through to shake out your hands."
+    ],
+    "youtubeSearchQuery": "active dead hang shoulder shift mobility"
+  },
+  {
+    "id": "foam_thoracic_extension",
+    "name": "Foam Roller Thoracic Spine Extensions",
+    "equipment": "FOAM_ROLLER",
+    "category": "MOBILITY",
+    "targetRegions": ["SHOULDERS_THORACIC", "UPPER_BACK_LATS"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": true,
+    "setupNote": "Place the foam roller horizontally under your mid-back (shoulder blade area), hands supporting your head, hips on the floor.",
+    "cues": [
+      "Keep your lower ribs tucked so the extension happens purely in your upper back.",
+      "Exhale as you gently drape over the roller, hold 2 seconds, then curl back up.",
+      "Shift the roller 2–3 cm up or down every 3 reps—never roll the lower back directly."
+    ],
+    "youtubeSearchQuery": "foam roller thoracic spine extension olympic weightlifting"
+  },
+  {
+    "id": "foam_quad_hip_roll",
+    "name": "Foam Roller Quad & Hip Flexor Flush",
+    "equipment": "FOAM_ROLLER",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["QUADS_HIPS"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "WEEKEND_RECOVERY"],
+    "durationSeconds": 110,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Lie face-down in a forearm plank with one thigh on the foam roller and the other leg out to the side for support.",
+    "cues": [
+      "Roll slowly from just above the knee up to the front of the hip crease.",
+      "Pause on tender spots for 10 seconds and bend/straighten your knee 3–4 times.",
+      "Keep your breathing calm—don't hold your breath through soreness."
+    ],
+    "youtubeSearchQuery": "foam roll quads hip flexors pin and stretch"
+  },
+  {
+    "id": "foam_lat_roll",
+    "name": "Foam Roller Lat & Teres Release",
+    "equipment": "FOAM_ROLLER",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["UPPER_BACK_LATS", "SHOULDERS_THORACIC"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Lie on your side with your bottom arm extended overhead and the foam roller positioned just below your armpit.",
+    "cues": [
+      "Rock slightly backward onto the meaty outer edge of the shoulder blade.",
+      "Keep pressure moderate (5–6/10) and take slow exhales on tight spots.",
+      "Helps restore smooth front-rack elbows and snatch overhead lockouts."
+    ],
+    "youtubeSearchQuery": "foam roller lat release overhead mobility short"
+  },
+  {
+    "id": "foam_glute_roll",
+    "name": "Foam Roller Glute & Piriformis Release",
+    "equipment": "FOAM_ROLLER",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["QUADS_HIPS", "LOWER_BACK"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Sit on the foam roller, cross one ankle over the opposite knee (figure-4), and lean onto the crossed-leg glute.",
+    "cues": [
+      "Roll slowly in small circles across the upper/outer glute.",
+      "Pause on tender points for 15 seconds while letting the hip sink heavy.",
+      "Great antidote to both laptop sitting and heavy cleans/squats."
+    ],
+    "youtubeSearchQuery": "foam roller glute piriformis figure 4 release"
+  },
+  {
+    "id": "foam_calf_roll",
+    "name": "Foam Roller Calf & Soleus Flush",
+    "equipment": "FOAM_ROLLER",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["CALVES_FEET"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Sit on the floor with one calf resting on the foam roller; cross the other leg on top only if you want extra pressure.",
+    "cues": [
+      "Roll slowly from above the Achilles up toward the back of the knee.",
+      "Pause on tight spots and make 5 slow ankle circles in each direction.",
+      "Helps keep ankle dorsiflexion crisp for deep snatch & clean catches."
+    ],
+    "youtubeSearchQuery": "foam roll calves ankle mobility squat university"
+  },
+  {
+    "id": "foam_adductor_roll",
+    "name": "Foam Roller Inner Thigh (Adductor) Release",
+    "equipment": "FOAM_ROLLER",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["QUADS_HIPS"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Lie face-down, place the foam roller parallel to your body, and drape your bent inner thigh over it.",
+    "cues": [
+      "Roll slowly between the inner knee and mid-groin.",
+      "Extend and bend your knee gently when you find a tight band.",
+      "Relieves bottom-of-the-squat groin tightness after heavy sessions."
+    ],
+    "youtubeSearchQuery": "foam roller adductor inner thigh release mobility"
+  },
+  {
+    "id": "ball_plantar_fascia",
+    "name": "Massage Ball Foot & Plantar Fascia Release",
+    "equipment": "MASSAGE_BALL",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["CALVES_FEET"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Stand near your desk or Stall Bars for balance and place a small firm massage ball under the arch of your bare/socked foot.",
+    "cues": [
+      "Roll slowly from heel to ball of the foot, exploring inner and outer arches.",
+      "Pin tender spots and curl/spread your toes 5 times over the ball.",
+      "Zero floor setup—easy to do right next to your laptop."
+    ],
+    "youtubeSearchQuery": "lacrosse ball plantar fascia foot release short"
+  },
+  {
+    "id": "ball_glute_wall_floor",
+    "name": "Massage Ball Deep Glute & Hip Release",
+    "equipment": "MASSAGE_BALL",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["QUADS_HIPS", "LOWER_BACK"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Use a medium/large massage ball pinned between your upper-outer glute and a wall (or on the floor for deeper pressure).",
+    "cues": [
+      "Search just below the hip bone crest where sitting & heavy pulls build knots.",
+      "Hold steady pressure on 2–3 spots for 15–20 seconds while breathing out slowly.",
+      "Avoid direct sharp nerve pain down the leg—stay on muscle belly."
+    ],
+    "youtubeSearchQuery": "lacrosse ball glute medius wall release"
+  },
+  {
+    "id": "ball_pec_wall",
+    "name": "Massage Ball Pec & Front-Shoulder Wall Release",
+    "equipment": "MASSAGE_BALL",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["SHOULDERS_THORACIC"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Face a wall or door frame and pin a small/medium massage ball just below your collarbone and inward from the shoulder joint.",
+    "cues": [
+      "Lean gently into the ball and slowly raise/lower your arm like a snow angel.",
+      "Opens rounded laptop posture and clears front-shoulder tightness for jerks.",
+      "Stay off the bony collarbone and shoulder joint itself."
+    ],
+    "youtubeSearchQuery": "lacrosse ball pec minor wall release shoulder mobility"
+  },
+  {
+    "id": "ball_upper_trap_rhomboid",
+    "name": "Massage Ball Upper Back & Rhomboid Wall Roll",
+    "equipment": "MASSAGE_BALL",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["UPPER_BACK_LATS", "SHOULDERS_THORACIC"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Stand with your back to a wall, placing a massage ball between your spine and shoulder blade.",
+    "cues": [
+      "Hug your opposite shoulder to pull the shoulder blade out of the way.",
+      "Bend and straighten your knees slightly to roll up and down the tight strip.",
+      "Great relief after heavy upright rows, pulls, and hours at the keyboard."
+    ],
+    "youtubeSearchQuery": "lacrosse ball rhomboid upper trap wall release"
+  },
+  {
+    "id": "ball_forearm_desk",
+    "name": "Massage Ball Forearm & Wrist Flexor Release",
+    "equipment": "MASSAGE_BALL",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["WRISTS_FOREARMS"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Place a small massage ball on your desk and press the meaty inside/top of your forearm onto it.",
+    "cues": [
+      "Pin a tender spot below the elbow, then slowly flex, extend, and circle your wrist.",
+      "Cover both the flexor (palm-up) and extensor (palm-down) sides.",
+      "Restores comfortable front-rack wrist extension and eases typing tension."
+    ],
+    "youtubeSearchQuery": "lacrosse ball forearm wrist mobility front rack"
+  },
+  {
+    "id": "ball_tfl_side_hip",
+    "name": "Massage Ball Side Hip (TFL) Release",
+    "equipment": "MASSAGE_BALL",
+    "category": "SOFT_TISSUE",
+    "targetRegions": ["QUADS_HIPS"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Stand sideways to a wall and place a medium/large massage ball right into the front pocket area of your hip.",
+    "cues": [
+      "Apply gentle steady pressure while slowly lifting and rotating your knee.",
+      "Keep intensity tolerable—TFL is often surprisingly tender after heavy squats.",
+      "Breathe slowly to help the hip flexor complex let go."
+    ],
+    "youtubeSearchQuery": "lacrosse ball TFL hip release wall"
+  },
+  {
+    "id": "band_pull_aparts",
+    "name": "Resistance Band Pull-Aparts",
+    "equipment": "RESISTANCE_BAND",
+    "category": "ACTIVATION",
+    "targetRegions": ["UPPER_BACK_LATS", "SHOULDERS_THORACIC"],
+    "suitablePhases": ["PRE_LIFTING", "ACTIVE_BALANCE"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Hold a light band at shoulder height with palms up (external rotation bias) and slight tension already on the band.",
+    "cues": [
+      "Pull the band across your chest by squeezing your shoulder blades together—not shrugging.",
+      "Keep ribs stacked over pelvis without flaring your lower back.",
+      "Do 2 smooth sets of 12–15 reps with a brief shake-out in between."
+    ],
+    "youtubeSearchQuery": "resistance band pull aparts posture shoulder health"
+  },
+  {
+    "id": "band_shoulder_passthroughs",
+    "name": "Banded Shoulder Pass-Throughs & Around-the-Worlds",
+    "equipment": "RESISTANCE_BAND",
+    "category": "MOBILITY",
+    "targetRegions": ["SHOULDERS_THORACIC", "UPPER_BACK_LATS"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Take a wide grip on a light resistance band in front of your hips.",
+    "cues": [
+      "Sweep straight arms smoothly overhead and behind you with gentle band tension.",
+      "Widen your grip immediately if you feel any shoulder pinching.",
+      "Finish the last 30 seconds with slow single-arm around-the-worlds."
+    ],
+    "youtubeSearchQuery": "band shoulder dislocates pass throughs olympic weightlifting"
+  },
+  {
+    "id": "band_ankle_dorsiflexion",
+    "name": "Banded Ankle Dorsiflexion Mobilization",
+    "equipment": "RESISTANCE_BAND",
+    "category": "MOBILITY",
+    "targetRegions": ["CALVES_FEET", "QUADS_HIPS"],
+    "suitablePhases": ["PRE_LIFTING", "ACTIVE_BALANCE", "POST_LIFTING_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Anchor a medium/heavy band low on the Stall Bars (Puolapuut) and loop it low across the front crease of your ankle.",
+    "cues": [
+      "Step forward into tension and drive your knee straight over your middle toes.",
+      "Keep your heel glued down—hold 2 seconds at end range for 10–12 slow pulses.",
+      "Directly improves upright catch depth in snatches and cleans."
+    ],
+    "youtubeSearchQuery": "banded ankle dorsiflexion mobilization squat university"
+  },
+  {
+    "id": "band_hip_capsule",
+    "name": "Banded Hip Capsule Opener",
+    "equipment": "RESISTANCE_BAND",
+    "category": "MOBILITY",
+    "targetRegions": ["QUADS_HIPS", "LOWER_BACK"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Anchor a heavy band low on the Stall Bars (Puolapuut), step one leg through high into the hip crease, and kneel in a half-kneeling lunge.",
+    "cues": [
+      "Squeeze the banded-side glute and gently shift hips forward into the stretch.",
+      "Add 4–5 slow side bends away from the anchor to open the psoas.",
+      "Keep the motion smooth and pain-free."
+    ],
+    "youtubeSearchQuery": "banded hip flexor mobilization squat university"
+  },
+  {
+    "id": "band_external_rotation",
+    "name": "Banded Shoulder External Rotations",
+    "equipment": "RESISTANCE_BAND",
+    "category": "ACTIVATION",
+    "targetRegions": ["SHOULDERS_THORACIC"],
+    "suitablePhases": ["PRE_LIFTING", "ACTIVE_BALANCE"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Anchor a light band to the Stall Bars (Puolapuut) at elbow height, stand sideways, and tuck your elbow gently to your ribs.",
+    "cues": [
+      "Rotate your forearm smoothly outward without twisting your torso.",
+      "Control the return slowly—10–12 crisp reps per arm.",
+      "Builds rotator cuff resilience for heavy snatch and jerk lockouts."
+    ],
+    "youtubeSearchQuery": "banded shoulder external rotation rotator cuff warmup"
+  },
+  {
+    "id": "weight_goblet_pry",
+    "name": "Light Goblet Squat Hip & Ankle Pry",
+    "equipment": "WEIGHTS",
+    "category": "MOBILITY",
+    "targetRegions": ["QUADS_HIPS", "CALVES_FEET", "LOWER_BACK"],
+    "suitablePhases": ["PRE_LIFTING", "ACTIVE_BALANCE"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Hold a light dumbbell, kettlebell, or plate (6–12 kg) close to your chest as a counterbalance and sink into a comfortable deep squat.",
+    "cues": [
+      "Use your elbows to gently pry your knees outward while keeping your chest tall.",
+      "Shift weight slowly left and right to drive each knee forward over the toes.",
+      "Stand up for a 5-second shake-out halfway through so legs stay fresh."
+    ],
+    "youtubeSearchQuery": "goblet squat pry hip ankle mobility weightlifting"
+  },
+  {
+    "id": "weight_halo_opener",
+    "name": "Light Kettlebell / Plate Thoracic Halos",
+    "equipment": "WEIGHTS",
+    "category": "MOBILITY",
+    "targetRegions": ["SHOULDERS_THORACIC", "UPPER_BACK_LATS"],
+    "suitablePhases": ["PRE_LIFTING", "ACTIVE_BALANCE"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Hold a light weight (4–8 kg plate or kettlebell) at chest height, standing tall with ribs stacked.",
+    "cues": [
+      "Circle the weight slowly close around your head, dropping it behind the neck.",
+      "Keep your rib cage and head still—let the shoulders and T-spine glide.",
+      "Perform 5 slow halos clockwise, then 5 counterclockwise."
+    ],
+    "youtubeSearchQuery": "kettlebell halo shoulder thoracic mobility short"
+  },
+  {
+    "id": "weight_bottoms_up_hold",
+    "name": "Light Overhead Scapular Stability Hold",
+    "equipment": "WEIGHTS",
+    "category": "ACTIVATION",
+    "targetRegions": ["SHOULDERS_THORACIC", "WRISTS_FOREARMS"],
+    "suitablePhases": ["ACTIVE_BALANCE"],
+    "durationSeconds": 90,
+    "isUnilateral": true,
+    "requiresFloor": false,
+    "setupNote": "Press a very light dumbbell or kettlebell overhead (or bottoms-up at 90 degrees) with a stacked wrist.",
+    "cues": [
+      "Reach actively toward the ceiling with a steady shoulder blade.",
+      "Walk slowly around your room or march in place for 30–40 seconds per side.",
+      "Keep the weight light—this is about joint centration, not grinding."
+    ],
+    "youtubeSearchQuery": "kettlebell bottoms up carry shoulder stability"
+  },
+  {
+    "id": "bw_worlds_greatest_stretch",
+    "name": "World's Greatest Stretch (Lunge + T-Spine Twist)",
+    "equipment": "BODYWEIGHT",
+    "category": "MOBILITY",
+    "targetRegions": ["QUADS_HIPS", "SHOULDERS_THORACIC", "LOWER_BACK"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Step into a long runner's lunge with back knee lifted or resting lightly on a mat.",
+    "cues": [
+      "Drop your inside elbow toward your front instep, then rotate your chest open toward the ceiling.",
+      "Follow your top hand with your eyes and exhale fully at the top of each twist.",
+      "Flow smoothly for 4–5 slow reps per side."
+    ],
+    "youtubeSearchQuery": "worlds greatest stretch mobility tutorial short"
+  },
+  {
+    "id": "bw_90_90_hip_switches",
+    "name": "90/90 Hip Internal & External Rotation Switches",
+    "equipment": "BODYWEIGHT",
+    "category": "MOBILITY",
+    "targetRegions": ["QUADS_HIPS", "LOWER_BACK"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": true,
+    "setupNote": "Sit on the floor with both knees bent 90 degrees, hands lightly behind you for support if needed.",
+    "cues": [
+      "Keep your heels anchored and slowly windshield-wiper your knees to the opposite side.",
+      "Pause 2 seconds at each side with a tall spine and gentle forward hinge.",
+      "Directly counteracts hip stiffness from desk chairs and heavy squatting."
+    ],
+    "youtubeSearchQuery": "90 90 hip switches mobility squat university"
+  },
+  {
+    "id": "bw_wrist_front_rack",
+    "name": "Desk-Side Wrist & Front-Rack Mobility Flow",
+    "equipment": "BODYWEIGHT",
+    "category": "MOBILITY",
+    "targetRegions": ["WRISTS_FOREARMS"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Place palms flat on your desk (or tabletop) with fingers pointing forward, then sideways, then gently back toward you.",
+    "cues": [
+      "Lean gently forward over straight elbows to mobilize wrist extension.",
+      "Flip onto the backs of your hands with light pressure for 20 seconds.",
+      "Finish with 10 slow full-range wrist circles and finger flicks."
+    ],
+    "youtubeSearchQuery": "wrist mobility front rack olympic weightlifting catalyst athletics"
+  },
+  {
+    "id": "bw_thoracic_open_books",
+    "name": "Side-Lying Thoracic Open Books",
+    "equipment": "BODYWEIGHT",
+    "category": "MOBILITY",
+    "targetRegions": ["SHOULDERS_THORACIC", "LOWER_BACK", "UPPER_BACK_LATS"],
+    "suitablePhases": ["POST_LIFTING_RECOVERY", "PRE_LIFTING", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 100,
+    "isUnilateral": true,
+    "requiresFloor": true,
+    "setupNote": "Lie on your side with your top knee pinned down on a foam roller or pillow so your hips stay locked.",
+    "cues": [
+      "Sweep your top arm open across your body toward the opposite floor.",
+      "Take one full slow exhale at the open position before returning.",
+      "Keep the top knee pinned so all rotation comes cleanly from the upper back."
+    ],
+    "youtubeSearchQuery": "thoracic open book stretch mobility short"
+  },
+  {
+    "id": "bw_deep_squat_sit",
+    "name": "Relaxed Deep Squat Rest & Breathing",
+    "equipment": "BODYWEIGHT",
+    "category": "DECOMPRESSION",
+    "targetRegions": ["QUADS_HIPS", "CALVES_FEET", "LOWER_BACK"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Drop into a relaxed bottom squat, holding a Stall Bars rung or desk edge lightly if heels lift.",
+    "cues": [
+      "Let your lower back round softly and decompress while breathing into your belly.",
+      "Gently rock ankles left and right to lubricate hips and knees.",
+      "Stand up slowly after 60–90 seconds—perfect mid-day chair antidote."
+    ],
+    "youtubeSearchQuery": "deep squat resting hold mobility benefits"
+  },
+  {
+    "id": "bw_chin_tucks_neck",
+    "name": "Desk-Posture Chin Tucks & Gentle Neck Circles",
+    "equipment": "BODYWEIGHT",
+    "category": "DECOMPRESSION",
+    "targetRegions": ["SHOULDERS_THORACIC", "UPPER_BACK_LATS"],
+    "suitablePhases": ["PRE_LIFTING", "POST_LIFTING_RECOVERY", "ACTIVE_BALANCE", "WEEKEND_RECOVERY"],
+    "durationSeconds": 90,
+    "isUnilateral": false,
+    "requiresFloor": false,
+    "setupNote": "Stand tall with your back and head lightly touching a wall (or simply stand away from your laptop).",
+    "cues": [
+      "Glide your chin straight back to lengthen the back of your neck—hold 3 seconds for 8 reps.",
+      "Drop shoulders away from ears and take slow half-circles ear-to-shoulder.",
+      "Undoes hours of forward-head laptop posture instantly."
+    ],
+    "youtubeSearchQuery": "chin tucks wall posture neck relief physical therapy"
+  }
+]

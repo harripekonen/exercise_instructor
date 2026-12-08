@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Exercise Instructor</string>
+    <string name="notification_channel_name">Workday Break Reminders</string>
+    <string name="notification_channel_description">Reminders for short Olympic weightlifting recovery and desk mobility breaks.</string>
+</resources>
