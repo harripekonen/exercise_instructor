@@ -115,12 +115,12 @@ class ScheduleCalculator {
                     }
                     !current.isAfter(endOfDayWindow) -> current
                     else -> {
-                        current = current.plusDays(1).with(workStart).withSecond(0).withNano(0)
+                        current = current.plusDays(1).with(LocalTime.MIDNIGHT)
                         continue
                     }
                 }
             } else {
-                current = current.plusDays(1).with(workStart).withSecond(0).withNano(0)
+                current = current.plusDays(1).with(LocalTime.MIDNIGHT)
             }
         }
         return current
