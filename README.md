@@ -1,8 +1,24 @@
-# Exercise Instructor (Android)
+# Exercise Instructor — OLY Recovery & Workday Breaks
 
-A native Android (Kotlin + Jetpack Compose) workday micro-break coach tailored around **Olympic weightlifting** recovery and home equipment (**Stall Bars / Puolapuut**, pull-up bar, resistance bands, weights, foam roller, massage balls, and bodyweight).
+A workday micro-break coach tailored around **Olympic weightlifting** recovery and home equipment (**Stall Bars / Puolapuut**, pull-up bar, resistance bands, weights, foam roller, massage balls, and bodyweight).
 
-Built automatically as a sideloadable `.apk` via **GitHub Actions** — no Google Play Store and no local Android SDK required.
+Includes two clients sharing the same 36-exercise catalog and recovery engine:
+- **Installable Web App (PWA) (`web/`)** — Hosted free on **GitHub Pages**. Installs directly to your Android home screen via Chrome with **no APK / unknown-sources required** (works on work-managed Android phones!) and also runs on your Mac laptop for desktop break notifications.
+- **Native Android App (`app/`)** — Kotlin + Jetpack Compose sideloadable `.apk` built automatically by GitHub Actions (for personal Android devices or private Google Play Internal Testing).
+
+---
+
+## Quick Start: Install the Web App (PWA) on Android & Mac
+
+1. **Enable GitHub Pages once** in your repo:
+   - Go to **Settings → Pages** → under **Build and deployment**, set **Source** to **GitHub Actions**.
+   - Re-run or wait for the **Deploy PWA to GitHub Pages** workflow under **Actions**.
+2. **Open on your Android phone (Chrome):**
+   - Visit `https://harripekonen.github.io/exercise_instructor/`
+   - Tap the Chrome menu (**⋮**) → **Add to Home screen** / **Install app**.
+   - Launches full-screen like a native app, works offline, keeps screen awake during breaks, plays audio/vibration cues, embeds YouTube demos, and stores local recorded clips offline in IndexedDB.
+3. **Open on your Mac laptop while working:**
+   - Open the same URL in Chrome/Safari, go to **Schedule → Enable Notifications**, and keep the tab open for desktop break notifications & chimes right at your desk (plus quick **Meeting Pause** and `.ics` calendar reminder export).
 
 ---
 

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1417" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Exercise Instructor — OLY Recovery & Workday Breaks</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <h1 id="topbar-title">Exercise Instructor</h1>
+      <span id="topbar-badge" class="topbar-badge">OLY Breaks</span>
+    </header>
+
+    <main id="main-content" class="main-content"></main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <div class="bottom-nav-inner">
+        <button class="nav-btn active" data-tab="today">
+          <span class="nav-icon">🏠</span>
+          <span>Today</span>
+        </button>
+        <button class="nav-btn" data-tab="library">
+          <span class="nav-icon">🏋️</span>
+          <span>Library</span>
+        </button>
+        <button class="nav-btn" data-tab="settings">
+          <span class="nav-icon">⚙️</span>
+          <span>Schedule</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Full-screen Guided Break Player -->
+  <div id="break-overlay" class="overlay" role="dialog" aria-modal="true" aria-label="Guided Micro-Break"></div>
+
+  <!-- Modal Sheet (Exercise Media Editor / Add Exercise / Add OLY Session) -->
+  <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div id="modal-sheet" class="modal-sheet"></div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
